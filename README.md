@@ -33,7 +33,7 @@
 
 <p align="center">
   <a href="https://zy.majh.top/" target="_blank">
-    <img src="./assets/screenshots/pc-home.png" alt="玄枢中医研习 PC 端首页工作台" width="100%" />
+    <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-home.png" alt="玄枢中医研习 PC 端首页工作台" width="100%" />
   </a>
   <br />
   <sub>▲ 玄枢（TCM.OS）PC 端首页工作台：聚合智能研读框、四大核心研学模块、交互式「伤寒六经 · 极区图」与「五行脏腑 · 五圆阵」</sub>
@@ -54,17 +54,17 @@
 
 ### 1. 智能研习 · 超级助手（选词速查 + 原典溯源）
 <p align="center">
-  <img src="./assets/screenshots/pc-ai-assistant.png" alt="玄枢智能研习超级助手" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-assistant.png" alt="玄枢智能研习超级助手" width="100%" />
 </p>
 
 ### 2. 智能研习 · 23 席多学派圆桌（跨时空同台对照）
 <p align="center">
-  <img src="./assets/screenshots/pc-ai-roundtable.png" alt="玄枢多学派圆桌" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-roundtable.png" alt="玄枢多学派圆桌" width="100%" />
 </p>
 
 ### 3. 智能研习 · 多智能体协同调度（中医调度 + 任务过程透明可视）
 <p align="center">
-  <img src="./assets/screenshots/pc-ai-multi-agent.png" alt="玄枢多智能体协同" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-multi-agent.png" alt="玄枢多智能体协同" width="100%" />
 </p>
 
 ---
@@ -80,22 +80,22 @@
 
 ### 1. 资料查阅 · 3D 铜人经络与 425 腧穴三维定位系统
 <p align="center">
-  <img src="./assets/screenshots/pc-library-meridian-3d.png" alt="玄枢 3D 铜人经络与 425 腧穴三维定位系统" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-library-meridian-3d.png" alt="玄枢 3D 铜人经络与 425 腧穴三维定位系统" width="100%" />
 </p>
 
 ### 2. 资料查阅 · 84,294 首历代方剂大辞典
 <p align="center">
-  <img src="./assets/screenshots/pc-library-formula.png" alt="玄枢历代方剂大辞典" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-library-formula.png" alt="玄枢历代方剂大辞典" width="100%" />
 </p>
 
 ### 3. 资料查阅 · 全息速查抽屉（「小柴胡汤」多源聚合 + 一键追问智能体）
 <p align="center">
-  <img src="./assets/screenshots/pc-library-holographic.png" alt="玄枢全息速查抽屉与智能体联动" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-library-holographic.png" alt="玄枢全息速查抽屉与智能体联动" width="100%" />
 </p>
 
 ### 4. 核心经典研读 · 《伤寒论》多版本对照与词条高亮速查
 <p align="center">
-  <img src="./assets/screenshots/pc-classics-reader.png" alt="玄枢经典研读多版本对照阅读器" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-classics-reader.png" alt="玄枢经典研读多版本对照阅读器" width="100%" />
 </p>
 
 ---
@@ -107,15 +107,15 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <img src="./assets/screenshots/mobile-home.png" alt="玄枢移动端首页" width="260" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/mobile-home.png" alt="玄枢移动端首页" width="260" /><br />
       <sub><b>移动端首页工作台</b><br />聚合提问 · 四大入口直达</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./assets/screenshots/mobile-ai.png" alt="玄枢移动端 AI 问答" width="260" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/mobile-ai.png" alt="玄枢移动端 AI 问答" width="260" /><br />
       <sub><b>移动端 AI 问答研习</b><br />超级助手 · 学派圆桌 · 多智能体</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./assets/screenshots/mobile-library.png" alt="玄枢移动端典籍库" width="260" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/mobile-library.png" alt="玄枢移动端典籍库" width="260" /><br />
       <sub><b>移动端典籍库</b><br />五大资料库 · 配伍禁忌安全核查</sub>
     </td>
   </tr>
