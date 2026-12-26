@@ -65,19 +65,19 @@
 | **⚖️ 典籍横向对比** | 内置三大专项跨书对比看板：**历代医案**（最多 5 位名医并排对比，勾选直入圆桌）、**本草考证**（多部本草横向五维对比 + **生熟炮制对比表**）、**方剂溯源**（多部方书横向拆解组成、剂量比例与煎服法演变） | 跨朝代对比本草炮制、追溯名方演化、横向精读名家医案 |
 | **📜 古贤论道** | 收录 **24 位先圣医道名医**（神农、扁鹊、岐伯、张仲景、孙思邈、李时珍、叶天士、张锡纯等）+ **6 大杏林百家流派**，配工笔古风丹青圣像、生平史略、传世著述与代表经方，一键 1v1 沉浸论道 | 精读特定医家学术思想、沉浸式体会古圣临证心法 |
 
-### 1. 智能研习 · 超级助手（三源循证 + 选词速查 + 辨证剪枝收敛）
+### 1. 智能研习 · 超级助手实测（三源循证 + 站内实据直出 + 八纲辨证与经方拆解）
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-assistant.png" alt="玄枢智能研习超级助手" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-assistant.png" alt="玄枢智能研习超级助手真实问答效果" width="100%" />
 </p>
 
-### 2. 智能研习 · 23 席多学派圆桌（并行流式作答 + 共识与分歧自动提炼）
+### 2. 智能研习 · 23 席多学派圆桌实测（三派并行作答 + 提及本草图鉴 + 腧穴实拍视频）
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-roundtable.png" alt="玄枢多学派圆桌" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-roundtable.png" alt="玄枢多学派圆桌真实并行作答与本草腧穴图鉴" width="100%" />
 </p>
 
-### 3. 智能研习 · 54 角色多智能体协同（中医调度 + 动态角色 + 过程全透明）
+### 3. 智能研习 · 54 角色多智能体协同实测（中医调度 + 原文查证 + 任务过程全透明）
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-multi-agent.png" alt="玄枢多智能体协同" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-ai-multi-agent.png" alt="玄枢多智能体协同真实调度效果" width="100%" />
 </p>
 
 ---
@@ -91,9 +91,9 @@
 - **🔎 全息速查抽屉 × AI 联动闭环**：全站任意位置检索或点击实词，右侧抽屉一次性并行聚合返回 **「中药材 / 穴位（直达 3D 聚焦）/ 经典原文 / 百科·方词（含君臣佐使洞察卡）」** 四维结果，底部一键点击 **「带此资料追问主智能体」**，无缝串联「查—读—问」。
 - **📖 216 部经典 · 2,713 版本多版对照阅读器**：覆盖 161 位医家作者，单部《伤寒论》即达 **440 版**、《黄帝内经》**184 版**、《金匮要略》**147 版**、《本草纲目》**103 版**、《难经》**88 版**。支持同书多版本胶囊秒切、**双版并排字符级 LCS 异文 Diff 高亮（红删绿增）**、**AI 活体古籍精讲**（白话精译 + 病因病机证候治法脉络图 + 历代注家要点）与**版本异文 AI 考辨**，并自动展示个人第二大脑反链笔记。
 
-### 1. 资料查阅 · 3D 分层解剖铜人与 425 腧穴定位系统
+### 1. 资料查阅 · 「形·肉·脉·骨·脏」3D 分层解剖与 425 腧穴定位工作台
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-library-meridian-3d.png" alt="玄枢 3D 铜人经络与 425 腧穴三维定位系统" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/xlys997/xuanshuzhongyi@main/assets/screenshots/pc-library-meridian-3d.png" alt="玄枢 3D 分层解剖经络与 425 腧穴三维定位系统" width="100%" />
 </p>
 
 ### 2. 资料查阅 · 84,294 首历代方剂大辞典
